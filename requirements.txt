@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sentence-transformers
+scikit-learn
+faiss-cpu
+numpy
+pandas
+matplotlib
+seaborn
+umap-learn
